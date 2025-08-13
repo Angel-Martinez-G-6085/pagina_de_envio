@@ -1,0 +1,42 @@
+<svg width="640" height="160" viewBox="0 0 640 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t">
+  <title id="t">Logística MX — Logo</title>
+
+  <!-- ICONO (badge circular + ruta + camión + pin) -->
+  <g transform="translate(16,16)">
+    <!-- Aro exterior -->
+    <circle cx="48" cy="48" r="46" fill="#1E3A8A"></circle>
+    <!-- Disco interior -->
+    <circle cx="48" cy="48" r="42" fill="#0B2B4C"></circle>
+
+    <!-- Ruta punteada hacia el pin -->
+    <path d="M16 68 C 32 58, 50 48, 68 36" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 6"></path>
+
+    <!-- Camión en el origen (sustituye al punto naranja) -->
+    <g transform="translate(10,58)">
+      <!-- Caja -->
+      <rect x="0" y="0" width="26" height="12" rx="2" fill="#F97316"></rect>
+      <!-- Cabina -->
+      <rect x="26" y="3" width="10" height="9" rx="2" fill="#FFFFFF"></rect>
+      <!-- Ventana -->
+      <rect x="28" y="4.5" width="6" height="3.5" rx="1" fill="#1E3A8A"></rect>
+      <!-- Ruedas -->
+      <circle cx="8" cy="14" r="4" fill="#FFFFFF"></circle>
+      <circle cx="26" cy="14" r="4" fill="#FFFFFF"></circle>
+      <circle cx="8" cy="14" r="2" fill="#0B2B4C"></circle>
+      <circle cx="26" cy="14" r="2" fill="#0B2B4C"></circle>
+    </g>
+
+    <!-- Pin de ubicación (destino) -->
+    <path d="M68 20c-8.837 0-16 7.163-16 16 0 12.5 16 28 16 28s16-15.5 16-28c0-8.837-7.163-16-16-16z" fill="#FFFFFF"></path>
+    <circle cx="68" cy="36" r="6" fill="#F97316"></circle>
+  </g>
+
+  <!-- WORDMARK -->
+  <g transform="translate(140,44)">
+    <text x="0" y="44" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial" font-size="48" font-weight="700" letter-spacing="-0.5" fill="#0B2B4C">
+      Logística
+      <tspan dx="10" fill="#F97316">MX</tspan>
+    </text>
+    <rect x="0" y="86" width="220" height="6" rx="3" fill="#F97316" opacity="0.85"></rect>
+  </g>
+</svg>

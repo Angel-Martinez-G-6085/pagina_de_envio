@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Plugins que usan muchos componentes de Tailwind UI (opcional) */
+@plugin "@tailwindcss/forms";
+@plugin "@tailwindcss/typography";
+@plugin "@tailwindcss/aspect-ratio";
+
+  html,body{
+    scroll-behavior:smooth;
+  }
